@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CDN Example</title>
+
+  <!-- ✅ Bootstrap CSS CDN -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+  />
+
+  <!-- ✅ jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <style>
+    body {
+      padding: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container text-center">
+    <h1 class="mb-4 text-primary">🚀 CDN Example</h1>
+
+    <button id="clickBtn" class="btn btn-success">Meeda Nannu Click Cheyyandi!</button>
+
+    <p id="output" class="mt-3 text-secondary"></p>
+  </div>
+
+  <!-- ✅ Bootstrap JS Bundle (Optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ✅ jQuery click function
+    $('#clickBtn').click(function () {
+      $('#output').text('Bakasura cheppina vidhamga, nuvvu button click chesavu!');
+    });
+  </script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./index.css" />
+    <title>Namaste REACT JS</title>
+</head>
+<body>
+    <div id="root">
+        <h1>Ajaysai!</h1>
+    </div>
+    <!-- <script>
+        const heading = document.createElement('h1')
+        heading.innerHTML = "Hello Namastey Javascript!"
+        const rootEl = document.getElementById("root")
+        rootEl.appendChild(heading);
+    </script> -->
+    <!-- <script 
+    crossorigin src="https://unpkg.com/react@18/umd/react.development.js">
+    </script>
+    <script 
+    crossorigin 
+    src="https://unpkg.com/react-dom@18/umd/react-dom.development.js">
+</script> -->
+<script src="./App.js">
+    // const heading = React.createElement("h1",{},"Hello World From REACT!");
+    // const rootEl = ReactDOM.createRoot(document.getElementById("root"));
+    // rootEl.render(heading);
+</script>
+</body>
+</html>
+
+<!-- // const heading = React.createElement("h1",{id:"heading"},"Hello World From REACT!");
+const heading = React.createElement("div", {id:"parent"},
+    React.createElement("div",{id:"child"},[
+        [React.createElement("h1",{className:"headingel"},"I am Namaste React"), React.createElement("h2",{className:"headingel"},"I am H2 Tag")] //creating 2 html tags with array , with array only we can create multiple html elements
+    ]),
+    React.createElement("div",{id:"child2"},[
+        [React.createElement("h1",{},"I am H1 Tag"), React.createElement("h2",{},"I am H2 Tag")] //creating 2 html tags with array , with array only we can create multiple html elements
+    ]),
+)
+// console.log(heading) // returns objects
+console.log(heading)
+const rootEl = ReactDOM.createRoot(document.getElementById("root"));
+rootEl.render(heading); -->
+
+
+<!-- const TitleComponent = () => (
+    <h1>Namste React from JSX</h1>
+)
+const HeadingCOmponent = () =>(
+    <div>
+        <TitleComponent/>
+        <h1>Namastey React JS from Functional components</h1>
+    </div> 
+) -->
+
+ {/* <RestaurentCard resName="KFC" cuisine="Chicken,Leg Piece"/> */}
+{/* <RestaurentCard resName="Meghana Food" cuisine="Chicken,Leg Piece"/> */}
+
+
+        [
+    {        
+        info: {
+        id: "1001667",
+        name: "Aroma Spices Multicuisine Train Restaurant",
+        cloudinaryImageId: "bbb_onacnc.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 40000,
+        cuisines: [
+        "Chinese",
+        "Biryani",
+        "Tandoor",
+        "Indian",
+        "Beverages",
+        "Ice Cream"
+    ],
+    avgRating: 3.5,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },
+},
+{    info: {
+        id: "10045677",
+        name: "Frutiee Juicess",
+        cloudinaryImageId: "B8_rqcd3y.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 30000,
+        cuisines: [
+        "Raw Juices",
+        "Smothies",
+        "Cold Coffie"
+    ],
+    avgRating: 3.9,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+
+{    info: {
+        id: "10234677",
+        name: "Andhra Spice",
+        cloudinaryImageId: "B2_x3mv2k.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 25000,
+        cuisines: [
+        "Biryani",
+        "Tandoor",
+        "Indian",
+        "Ice Cream"
+    ],
+    avgRating: 3.9,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+
+{    info: {
+        id: "135235677",
+        name: "5 Star Restayrant",
+        cloudinaryImageId: "food1_otbg0c.jpg",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 70000,
+        cuisines: [
+        "Chinese",
+        "Biryani",
+        "Tandoor",
+        "Indian",
+        "Beverages",
+        "Ice Cream"
+    ],
+    avgRating: 3.1,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+
+{    info: {
+        id: "175123677",
+        name: "RRayalaseema Spicy",
+        cloudinaryImageId: "B5_utudkq.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 20000,
+        cuisines: [
+        "Chinese",
+        "Biryani",
+        "Tandoor",
+        "Indian",
+        "Beverages",
+        "Ice Cream"
+    ],
+    avgRating: 4.5,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    },},
+
+{    info: {
+        id: "1234645855",
+        name: "Firdoos Restaurant",
+        cloudinaryImageId: "B6_x8ipxv.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 35000,
+        cuisines: [
+        "Biryani",
+        "Tandoor",
+        "Indian",
+        "Beverages",
+    ],
+    avgRating: 4.0,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+{    info: {
+        id: "753423567",
+        name: "Mayura Restaurant",
+        cloudinaryImageId: "food2_e4dd5j.jpg",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 25000,
+        cuisines: [
+        "Chinese",
+        "Breads speacial"
+    ],
+    avgRating: 4.5,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+{    info: {
+        id: "345784567",
+        name: "Mansa In",
+        cloudinaryImageId: "B9_q4fslc.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 35000,
+        cuisines: [
+        "Burgers",
+        "chinese",
+        "Italian"
+    ],
+    avgRating: 4.4,
+    parentId: "583900",
+    deliveryTime: 20,
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+{    info: {
+        id: "8652454883",
+        name: "Nawabs Restaurant",
+        cloudinaryImageId: "biryani_kdsg9g.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 30000,
+        cuisines: [
+        "Mutton",
+        "Kadai Mutton",
+        "Bongu Mutton",
+        "Indian Spicy"
+
+    ],
+    avgRating: 4.0,
+    parentId: "583900",
+    deliveryTime: 20,
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+{    info: {
+        id: "356876543",
+        name: "Arabic Restaurant",
+        cloudinaryImageId: "shavarma_qd4eac.avif",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 30000,
+        cuisines: [
+        "Chicken",
+        "Mutton",
+        "Fish",
+        "Ceabs"
+    ],
+    avgRating: 4.1,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+{    info: {
+        id: "3456789876",
+        name: "Arabic Restaurant",
+        cloudinaryImageId: "food3_holwek.jpg",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 30000,
+        cuisines: [
+        "Pav Baji",
+        "Vada Pao"
+    ],
+    avgRating: 4.1,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+    },},
+{    info: {
+        id: "9876543345",
+        name: "Arabic Restaurant",
+        cloudinaryImageId: "food4_ewfokq.jpg",
+        locality: "New BusStand",
+        areaName: "New BusStand",
+        costForTwo: 30000,
+        cuisines: [
+        "Chicken Rice",
+        "fried rice"
+    ],
+    avgRating: 3.0,
+    deliveryTime: 20,
+    parentId: "583900",
+    avgRatingString: "4.3",
+    totalRatingsString: "344",
+
+    },},
+    ]
